@@ -23,6 +23,8 @@ A flaw in MongoDB's zlib message decompression returns the allocated buffer size
 | 7.0.x | 7.0.0 - 7.0.27 | 7.0.28 |
 | 6.0.x | 6.0.0 - 6.0.26 | 6.0.27 |
 | 5.0.x | 5.0.0 - 5.0.31 | 5.0.32 |
+| 4.4.x | 4.4.0 - 4.4.29 | 4.4.30 |
+| ≤4.2.x | All versions | None |
 
 ## Usage
 
